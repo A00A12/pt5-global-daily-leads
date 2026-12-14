@@ -8,7 +8,7 @@
     "today_rows": 100,
     "unique_names": 100,
     "contact_today": 10,
-    "feishu_import": "已通过"
+    "feishu_import": "数量及字段回查通过；其余线索质量复核未完成"
   },
   "leads": [
     {
@@ -1509,25 +1509,25 @@
     },
     {
       "lead_id": "PT5-20261214-069",
-      "name": "Breaking News, Latest News and Videos | CNN",
+      "name": "ADDIS NETWORK S.L.",
       "category": "Agency/代投/建站运营服务商",
       "country": "西班牙",
-      "region_timezone": "西班牙 / 具体地区及时区以官方联系页为准",
-      "priority": "A",
+      "region_timezone": "西班牙瓦伦西亚 Paterna / Europe/Madrid",
+      "priority": "B",
       "contact_today": false,
-      "target_customer": "需要 Shopify 建站、电商运营或增长服务的品牌和零售商",
-      "customer_profile": "官网公开服务页所服务的电商品牌客户；具体项目范围以官方说明为准。",
-      "public_pricing": "以官网公开收费、咨询或资格说明为准",
+      "target_customer": "需要 Shopify 或 PrestaShop 建设与数字营销服务的电商企业",
+      "customer_profile": "在西班牙经营 B2B 或 B2C 在线零售，寻求电商网站开发、系统集成或数字营销支持的企业；规模及合作需求待确认。",
+      "public_pricing": "以官网公开咨询和报价为准",
       "recommended_approach": "为其电商品牌客户提供不抢客户的采购、质检、仓储和白标履约支持。",
       "contact_talking_points": "说明 PT5 Global 可为其电商品牌客户提供不抢客户的采购、质检、仓储和白标履约支持。",
-      "public_contact": "https://facebook.com/CNN",
-      "website_url": "https://www.cnn.com/",
-      "phone": "d,buildEpisodeHeadline:m,normalizeImageUri:o}}}]);",
-      "email": "",
+      "public_contact": "https://www.addis.es/contacto/",
+      "website_url": "https://www.addis.es/",
+      "phone": "+34 96 134 46 64",
+      "email": "info@addis.es",
       "whatsapp": "",
       "community_url": "",
-      "source_url": "https://www.cnn.com/",
-      "notes": "联系方式核验：2 个所列公开网址已于 2026-12-14 访问；所访问页面已核验但未发现可确认邮箱；电话依据所访问公开页面，其他页面可能另有信息。主体、国家及类别仍须依据页面内容复核。"
+      "source_url": "https://www.addis.es/",
+      "notes": "联系方式核验：2026-12-14 访问官网和联系页，联系页明确公开邮箱、电话及瓦伦西亚地址；2026-12-14 发现并核实，以此替换误收的 CNN 新闻首页。"
     },
     {
       "lead_id": "PT5-20261214-070",
